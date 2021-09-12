@@ -23,14 +23,14 @@
 <summary>About me</summary>
   Hello, my name is Adiel Pereira I am a backend developer. I have greater affinity with node.js and typescript but I also develop with java and spring boot.
 <br/>
-  I study computer science at the federal university of uberlandia (UFU). I'm part of ASCII, UFU's Junior Computing Company as a backend tech lead.
+  I study computer science at the Federal University of Uberlandia (UFU). I'm part of ASCII, UFU's Junior Computing Company as a backend tech lead.
 </details>
 
 <details>
 <summary>Sobre mim</summary>
   Olá, me chamo Adiel Pereira sou desenvolvedor backend. Tenho maior afinidade com node.js e typescript mas também desenvolvo com java e spring boot.
 <br/>
-  Estudo ciência da computação pela universidade federal de uberlandia (UFU). Participo da ASCII, empresa júnior de computação da UFU como líder técnico de backend.
+  Estudo ciência da computação pela Universidade Federal de Uberlandia (UFU). Participo da ASCII, empresa júnior de computação da UFU como líder técnico de backend.
 </details>
 <br/>
 <details>
