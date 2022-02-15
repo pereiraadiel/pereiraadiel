@@ -1,8 +1,8 @@
-<p align="center">
+<!-- <p align="center">
   <a href="https://github.com/pereiraadiel">
       <img src="https://adiel.dev/static/media/adiel-logo.f0a71d5f.png" alt="Adiel Pereira" width="200"/>
    </a>
-</p>
+</p> -->
 <p align="center">
   <a href="https://linkedin.com/in/adielpereira" target="_blank" rel="noreferrer">
     <img src="https://user-images.githubusercontent.com/29776301/133005789-8f16eec2-59df-4ef7-b23c-d4a69bf4e435.png" alt="Linkedin" width="45" />
