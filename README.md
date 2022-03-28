@@ -1,20 +1,23 @@
-<!-- <p align="center">
-  <a href="https://github.com/pereiraadiel">
-      <img src="https://adiel.dev/static/media/adiel-logo.f0a71d5f.png" alt="Adiel Pereira" width="200"/>
-   </a>
-</p> -->
-<p align="center">
-  <a href="https://linkedin.com/in/adielpereira" target="_blank" rel="noreferrer">
-    <img src="https://user-images.githubusercontent.com/29776301/133005789-8f16eec2-59df-4ef7-b23c-d4a69bf4e435.png" alt="Linkedin" width="45" />
-  </a>
-  <a href="https://t.me/eadiel" target="_blank" rel="noreferrer">
-    <img src="https://user-images.githubusercontent.com/29776301/133005821-de31988d-6234-444b-9cf6-4e3106218caa.png" alt="Linkedin" width="45" />
-  </a>
-</p>
+## 👋 Hey! I'm Adiel Pereira!
 
-<p align="center">
-  <a href="https://github.com/pereiraadiel/pereiraadiel">
-      <img src="https://badges.pufler.dev/visits/pereiraadiel/pereiraadiel" alt="Visitors badge" />
-   </a>
-</p>
+- 💻 I’m currently working at [ASCII Empresa Junior](https://www.asciiej.com.br).
+- 👊 I’m looking for help with Node.js Backend Development.
+- 🤝 I’m looking to collaborate on Open source projects.
+  
+### Activities:
+<div>
+	<a href="https://github.com/pereiraadiel" />
+		<img height="150em" src="https://github-readme-stats.vercel.app/api?username=pereiraadiel&show_icons=true&theme=dark&include_all_commits=true&count_private=true" />
+		<img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pereiraadiel&layout=compact&langs_count=7&theme=dark" />
+</div>
+
+<a href="https://github.com/pereiraadiel/pereiraadiel">
+    <img src="https://badges.pufler.dev/visits/pereiraadiel/pereiraadiel" alt="Visitors badge" />
+ </a>
 <br/>
+
+#### Contacts:
+<div> 
+  <a href = "mailto:adielpereir@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/adielpereira/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
+</div>
