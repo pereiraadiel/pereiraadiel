@@ -1,7 +1,6 @@
 ## 👋 Hey! I'm Adiel Pereira!
 
 - 💻 I’m currently working at [ASCII Empresa Junior](https://www.asciiej.com.br).
-- 👊 I’m looking for help with Node.js Backend Development.
 - 🤝 I’m looking to collaborate on Open source projects.
   
 ### Activities:
