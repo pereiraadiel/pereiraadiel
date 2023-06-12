@@ -10,11 +10,8 @@
 <br/>
 
 ### Activities:
-<div>
-<img height="150em" src="https://github-readme-stats.vercel.app/api?username=pereiraadiel&show_icons=true&theme=dark&include_all_commits=true&count_private=true" width="60%" />
+<img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pereiraadiel&layout=compact&langs_count=7&theme=dark"  />
 
-<img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pereiraadiel&layout=compact&langs_count=7&theme=dark" width="37%"  />
-</div>
 
 <!-- <p align="left">
     <img align="center" alt="visitors" src="https://profile-counter.glitch.me/pereiraadiel/count.svg" />
