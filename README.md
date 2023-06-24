@@ -9,14 +9,7 @@
   
 <br/>
 
-### Activities:
 <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pereiraadiel&layout=compact&langs_count=7&theme=dark"  />
-
-
-<!-- <p align="left">
-    <img align="center" alt="visitors" src="https://profile-counter.glitch.me/pereiraadiel/count.svg" />
-</p> -->
-<br/>
 
 #### Contact me:
 <div> 
