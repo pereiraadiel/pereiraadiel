@@ -1,20 +1,48 @@
-<p>
-  <h1 align="center"><b>👋 Hey, I'm Adiel Pereira</b></h1>
-</p>
-<br/>
+# Adiel Pereira
 
-### I'm a backend Software Engineer
+### Software Engineer | Backend & Fullstack Development
 
-- 💻 I’m currently working at [CyberGênios](https://www.cybergenios.com.br).
-  
-<br/>
+Software Engineer focused on backend development, system architecture, and building reliable software solutions.
 
-<img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pereiraadiel&layout=compact&langs_count=7&theme=dark"  />
+I have experience developing APIs, payment integrations, distributed systems, and fullstack applications using Java, Node.js, TypeScript, and React.
 
-#### Contact me:
-<div> 
-  <a href = "mailto:adielpereir@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/adielpereira/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-</div>
+Currently expanding my expertise in **Go (Golang)**, exploring backend development, concurrency, API design, testing, and database integration.
 
+### Technologies & Tools
 
+**Languages**
+- Go
+- Java
+- TypeScript / JavaScript
+- Python
+
+**Backend**
+- Gin
+- NestJS
+- Node.js
+- Micronaut
+- REST APIs
+
+**Databases**
+- PostgreSQL
+- MongoDB
+- Redis
+
+**Infrastructure**
+- AWS
+- Docker
+- Kubernetes
+
+### Areas of Interest
+
+- Backend Engineering
+- Software Architecture
+- Microservices
+- Distributed Systems
+- Event-Driven Architecture
+- Concurrent Programming
+
+### Connect with me
+
+- [LinkedIn](https://www.linkedin.com/in/adielpereira)
+- [Portfolio](https://adiel.dev)
